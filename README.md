@@ -3,8 +3,8 @@
 This repository provides a **daily-updated blocklist** of IP addresses involved in malicious HTTP attacks targeting servers. Designed to protect both your systems and mine, the blocklist defends against common HTTP-based threats, including **probing**, **exploit attempts**, and **malicious bots**.
 
 [![Threat Level](https://img.shields.io/badge/Threat%20Level-MEDIUM-yellow)](.)
-[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-363-blue)](.)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--11--28-brightgreen)](.)
+[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-365-blue)](.)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--11--29-brightgreen)](.)
 
 ## 🔍 About This List
 
@@ -19,9 +19,9 @@ This is my **private blocklist**, built from traffic that actually made it throu
 |           THREAT OVERVIEW            |
 +--------------------------------------+
 | Status: MEDIUM                       |
-| Active IPs: 363                      |
-| Total Reports: 23,097                |
-| Unique Sources: 6,019                |
+| Active IPs: 365                      |
+| Total Reports: 23,125                |
+| Unique Sources: 6,029                |
 +--------------------------------------+
 ```
 
@@ -33,13 +33,13 @@ This is my **private blocklist**, built from traffic that actually made it throu
 🔥 Most Common Attack Types
 ──────────────────────────
 
-                HTTP Probing ▏ 6948 ███████████████████████████████████ ( 30.3%)
-         HTTP Bad User Agent ▏ 3794 ███████████████████ ( 16.6%)
-HTTP Admin Interface Probing ▏ 2883 ██████████████ ( 12.6%)
-        HTTP Sensitive Files ▏ 2781 ██████████████ ( 12.1%)
-         HTTP Wordpress Scan ▏ 1562 ███████ (  6.8%)
-      HTTP Crawl Non Statics ▏ 1329 ██████ (  5.8%)
-            HTTP CVE Probing ▏  978 ████ (  4.3%)
+                HTTP Probing ▏ 6958 ███████████████████████████████████ ( 30.3%)
+         HTTP Bad User Agent ▏ 3797 ███████████████████ ( 16.6%)
+HTTP Admin Interface Probing ▏ 2887 ██████████████ ( 12.6%)
+        HTTP Sensitive Files ▏ 2787 ██████████████ ( 12.2%)
+         HTTP Wordpress Scan ▏ 1564 ███████ (  6.8%)
+      HTTP Crawl Non Statics ▏ 1330 ██████ (  5.8%)
+            HTTP CVE Probing ▏  980 ████ (  4.3%)
        CVE-2017-9841 Exploit ▏  751 ███ (  3.3%)
      HTTP Backdoors Attempts ▏  692 ███ (  3.0%)
    CVE-2018-20062 (Thinkphp) ▏  383 █ (  1.7%)
@@ -56,16 +56,16 @@ HTTP Admin Interface Probing ▏ 2883 ██████████████
 🗺️ Top Source Countries
 ───────────────────────
 
- United States ▏ 7538 ███████████████████████████████████ ( 42.0%)
-United Kingdom ▏ 1949 █████████ ( 10.8%)
+ United States ▏ 7543 ███████████████████████████████████ ( 41.9%)
+United Kingdom ▏ 1960 █████████ ( 10.9%)
    Netherlands ▏ 1629 ███████ (  9.1%)
-        France ▏ 1308 ██████ (  7.3%)
+        France ▏ 1309 ██████ (  7.3%)
        Ireland ▏ 1284 █████ (  7.1%)
      Singapore ▏ 1071 ████ (  6.0%)
         Canada ▏  820 ███ (  4.6%)
        Germany ▏  802 ███ (  4.5%)
          Japan ▏  790 ███ (  4.4%)
-      Bulgaria ▏  775 ███ (  4.3%)
+      Bulgaria ▏  780 ███ (  4.3%)
 ```
 
 ## 📊 Activity Timeline
@@ -74,14 +74,14 @@ United Kingdom ▏ 1949 █████████ ( 10.8%)
 📅 Recent Activity (7 days)
 ──────────────────────────
 
-2026-11-21 ▏   20 █████████████████ ( 10.8%)
-2026-11-22 ▏   25 █████████████████████ ( 13.5%)
-2026-11-23 ▏   20 █████████████████ ( 10.8%)
-2026-11-24 ▏   23 ████████████████████ ( 12.4%)
-2026-11-25 ▏   33 ████████████████████████████ ( 17.8%)
-2026-11-26 ▏   40 ███████████████████████████████████ ( 21.6%)
-2026-11-27 ▏   22 ███████████████████ ( 11.9%)
-2026-11-28 ▏    2 █ (  1.1%)
+2026-11-22 ▏   25 █████████████████████ ( 13.0%)
+2026-11-23 ▏   20 █████████████████ ( 10.4%)
+2026-11-24 ▏   23 ████████████████████ ( 11.9%)
+2026-11-25 ▏   33 ████████████████████████████ ( 17.1%)
+2026-11-26 ▏   40 ███████████████████████████████████ ( 20.7%)
+2026-11-27 ▏   22 ███████████████████ ( 11.4%)
+2026-11-28 ▏   23 ████████████████████ ( 11.9%)
+2026-11-29 ▏    7 ██████ (  3.6%)
 ```
 
 ## 🔒 Security Notes
