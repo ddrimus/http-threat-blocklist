@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01 02:00:00 UTC",
-  "total_ips": 361,
+  "generated": "2026-12-02 02:00:00 UTC",
+  "total_ips": 365,
   "entries": [
     {
       "ip": "101.53.225.5",
@@ -241,6 +241,18 @@
       ]
     },
     {
+      "ip": "107.175.93.193",
+      "first_seen": "2026-12-01 18:57:28",
+      "last_seen": "2026-12-01 18:57:28",
+      "report_count": 1,
+      "scenarios": [
+        "http-probing"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
       "ip": "110.38.250.206",
       "first_seen": "2026-11-16 08:58:08",
       "last_seen": "2026-11-16 08:58:09",
@@ -315,6 +327,19 @@
       ],
       "countries": [
         "US"
+      ]
+    },
+    {
+      "ip": "13.140.222.25",
+      "first_seen": "2026-12-01 10:58:47",
+      "last_seen": "2026-12-01 10:58:50",
+      "report_count": 2,
+      "scenarios": [
+        "http-probing",
+        "http-admin-interface-probing"
+      ],
+      "countries": [
+        "DE"
       ]
     },
     {
@@ -425,18 +450,6 @@
       "report_count": 1,
       "scenarios": [
         "http-cve-probing"
-      ],
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "ip": "136.115.246.72",
-      "first_seen": "2026-11-16 06:01:57",
-      "last_seen": "2026-11-16 06:01:57",
-      "report_count": 1,
-      "scenarios": [
-        "http-probing"
       ],
       "countries": [
         "US"
@@ -585,6 +598,18 @@
       "ip": "139.59.37.187",
       "first_seen": "2026-11-22 11:31:53",
       "last_seen": "2026-11-22 11:31:53",
+      "report_count": 1,
+      "scenarios": [
+        "http-bad-user-agent"
+      ],
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "ip": "139.59.58.140",
+      "first_seen": "2026-12-01 13:46:03",
+      "last_seen": "2026-12-01 13:46:03",
       "report_count": 1,
       "scenarios": [
         "http-bad-user-agent"
@@ -1030,6 +1055,18 @@
       ]
     },
     {
+      "ip": "167.94.146.62",
+      "first_seen": "2026-12-01 13:39:45",
+      "last_seen": "2026-12-01 13:39:45",
+      "report_count": 1,
+      "scenarios": [
+        "http-bad-user-agent"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
       "ip": "167.94.146.63",
       "first_seen": "2026-11-20 10:13:59",
       "last_seen": "2026-11-20 10:13:59",
@@ -1235,8 +1272,8 @@
     {
       "ip": "172.236.28.161",
       "first_seen": "2026-10-04 20:26:02",
-      "last_seen": "2026-11-28 21:13:38",
-      "report_count": 15,
+      "last_seen": "2026-12-01 20:30:08",
+      "report_count": 17,
       "scenarios": [
         "http-probing",
         "http-admin-interface-probing",
@@ -1411,6 +1448,20 @@
       ]
     },
     {
+      "ip": "185.177.72.51",
+      "first_seen": "2026-12-01 16:51:19",
+      "last_seen": "2026-12-01 16:51:20",
+      "report_count": 3,
+      "scenarios": [
+        "http-probing",
+        "http-sensitive-files",
+        "http-crawl-non_statics"
+      ],
+      "countries": [
+        "FR"
+      ]
+    },
+    {
       "ip": "185.177.72.56",
       "first_seen": "2026-10-08 00:13:44",
       "last_seen": "2026-10-08 00:14:11",
@@ -1437,6 +1488,19 @@
         "http-admin-interface-probing",
         "http-sensitive-files",
         "http-crawl-non_statics"
+      ],
+      "countries": [
+        "FR"
+      ]
+    },
+    {
+      "ip": "185.177.72.75",
+      "first_seen": "2026-12-01 10:30:08",
+      "last_seen": "2026-12-01 10:30:08",
+      "report_count": 2,
+      "scenarios": [
+        "http-probing",
+        "http-sensitive-files"
       ],
       "countries": [
         "FR"
@@ -1752,6 +1816,18 @@
       ]
     },
     {
+      "ip": "20.119.73.208",
+      "first_seen": "2026-12-01 16:27:39",
+      "last_seen": "2026-12-01 16:27:39",
+      "report_count": 1,
+      "scenarios": [
+        "http-cve-probing"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
       "ip": "20.121.124.72",
       "first_seen": "2026-11-18 18:05:09",
       "last_seen": "2026-11-18 18:05:09",
@@ -1899,30 +1975,6 @@
       ],
       "countries": [
         "AU"
-      ]
-    },
-    {
-      "ip": "20.65.169.190",
-      "first_seen": "2026-11-16 13:59:11",
-      "last_seen": "2026-11-16 13:59:11",
-      "report_count": 1,
-      "scenarios": [
-        "CVE-2022-41082"
-      ],
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "ip": "20.65.171.69",
-      "first_seen": "2026-11-16 07:30:54",
-      "last_seen": "2026-11-16 07:30:54",
-      "report_count": 1,
-      "scenarios": [
-        "http-cve-probing"
-      ],
-      "countries": [
-        "US"
       ]
     },
     {
@@ -2285,6 +2337,19 @@
       ]
     },
     {
+      "ip": "216.180.246.62",
+      "first_seen": "2026-12-01 14:20:21",
+      "last_seen": "2026-12-01 14:20:21",
+      "report_count": 2,
+      "scenarios": [
+        "http-probing",
+        "http-admin-interface-probing"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
       "ip": "216.180.246.63",
       "first_seen": "2026-11-26 05:31:24",
       "last_seen": "2026-11-26 05:31:24",
@@ -2353,6 +2418,18 @@
       ],
       "countries": [
         "SG"
+      ]
+    },
+    {
+      "ip": "2602:80d:1008::b4",
+      "first_seen": "2026-12-01 07:00:18",
+      "last_seen": "2026-12-01 07:00:18",
+      "report_count": 1,
+      "scenarios": [
+        "http-bad-user-agent"
+      ],
+      "countries": [
+        "US"
       ]
     },
     {
@@ -3054,6 +3131,22 @@
       ]
     },
     {
+      "ip": "34.78.135.103",
+      "first_seen": "2026-12-01 17:35:43",
+      "last_seen": "2026-12-01 17:36:21",
+      "report_count": 5,
+      "scenarios": [
+        "http-probing",
+        "http-admin-interface-probing",
+        "http-wordpress-scan",
+        "http-sensitive-files",
+        "http-crawl-non_statics"
+      ],
+      "countries": [
+        "BE"
+      ]
+    },
+    {
       "ip": "34.81.148.154",
       "first_seen": "2026-09-22 17:20:06",
       "last_seen": "2026-09-22 22:21:56",
@@ -3303,6 +3396,18 @@
       "report_count": 1,
       "scenarios": [
         "http-cve-probing"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "ip": "40.74.210.65",
+      "first_seen": "2026-12-01 16:14:44",
+      "last_seen": "2026-12-01 16:14:44",
+      "report_count": 1,
+      "scenarios": [
+        "CVE-2022-41082"
       ],
       "countries": [
         "US"
@@ -3651,18 +3756,6 @@
       ]
     },
     {
-      "ip": "45.156.128.164",
-      "first_seen": "2026-11-16 02:19:27",
-      "last_seen": "2026-11-16 02:19:27",
-      "report_count": 1,
-      "scenarios": [
-        "CVE-2019-18935"
-      ],
-      "countries": [
-        "PT"
-      ]
-    },
-    {
       "ip": "45.43.60.98",
       "first_seen": "2026-09-13 16:42:57",
       "last_seen": "2026-10-08 11:05:26",
@@ -3694,8 +3787,8 @@
     {
       "ip": "45.92.1.14",
       "first_seen": "2026-11-30 22:22:55",
-      "last_seen": "2026-11-30 22:22:55",
-      "report_count": 1,
+      "last_seen": "2026-12-01 21:50:37",
+      "report_count": 4,
       "scenarios": [
         "http-probing"
       ],
@@ -3759,19 +3852,6 @@
       ]
     },
     {
-      "ip": "51.159.125.208",
-      "first_seen": "2026-11-01 07:40:53",
-      "last_seen": "2026-11-01 07:40:53",
-      "report_count": 2,
-      "scenarios": [
-        "http-probing",
-        "http-admin-interface-probing"
-      ],
-      "countries": [
-        "FR"
-      ]
-    },
-    {
       "ip": "51.159.4.12",
       "first_seen": "2026-11-03 10:44:04",
       "last_seen": "2026-11-03 10:45:26",
@@ -3797,18 +3877,6 @@
       ],
       "countries": [
         "FR"
-      ]
-    },
-    {
-      "ip": "51.8.88.251",
-      "first_seen": "2026-10-20 00:35:19",
-      "last_seen": "2026-11-01 07:49:12",
-      "report_count": 2,
-      "scenarios": [
-        "http-cve-probing"
-      ],
-      "countries": [
-        "US"
       ]
     },
     {
@@ -4012,8 +4080,8 @@
     {
       "ip": "66.132.172.32",
       "first_seen": "2026-11-24 11:52:48",
-      "last_seen": "2026-11-24 11:52:48",
-      "report_count": 1,
+      "last_seen": "2026-12-01 02:51:01",
+      "report_count": 2,
       "scenarios": [
         "http-bad-user-agent"
       ],
@@ -4061,18 +4129,6 @@
       "ip": "66.132.195.105",
       "first_seen": "2026-11-21 10:48:37",
       "last_seen": "2026-11-21 10:48:37",
-      "report_count": 1,
-      "scenarios": [
-        "http-bad-user-agent"
-      ],
-      "countries": [
-        "US"
-      ]
-    },
-    {
-      "ip": "66.132.195.106",
-      "first_seen": "2026-11-16 12:53:02",
-      "last_seen": "2026-11-16 12:53:02",
       "report_count": 1,
       "scenarios": [
         "http-bad-user-agent"
@@ -4250,9 +4306,21 @@
       ]
     },
     {
-      "ip": "66.132.195.98",
-      "first_seen": "2026-11-16 19:53:00",
-      "last_seen": "2026-11-16 19:53:00",
+      "ip": "66.132.195.90",
+      "first_seen": "2026-12-01 06:09:40",
+      "last_seen": "2026-12-01 06:09:40",
+      "report_count": 1,
+      "scenarios": [
+        "http-bad-user-agent"
+      ],
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "ip": "66.132.224.230",
+      "first_seen": "2026-12-01 09:53:48",
+      "last_seen": "2026-12-01 09:53:48",
       "report_count": 1,
       "scenarios": [
         "http-bad-user-agent"
@@ -4489,18 +4557,6 @@
       ]
     },
     {
-      "ip": "85.204.70.90",
-      "first_seen": "2026-11-16 09:29:16",
-      "last_seen": "2026-11-16 09:29:16",
-      "report_count": 1,
-      "scenarios": [
-        "http-probing"
-      ],
-      "countries": [
-        "FR"
-      ]
-    },
-    {
       "ip": "85.239.151.78",
       "first_seen": "2026-09-07 11:09:49",
       "last_seen": "2026-09-09 23:33:47",
@@ -4619,11 +4675,13 @@
     {
       "ip": "91.92.47.18",
       "first_seen": "2026-11-19 08:11:40",
-      "last_seen": "2026-11-19 08:11:40",
-      "report_count": 2,
+      "last_seen": "2026-12-01 22:59:41",
+      "report_count": 6,
       "scenarios": [
         "http-probing",
-        "http-sensitive-files"
+        "http-admin-interface-probing",
+        "http-sensitive-files",
+        "http-crawl-non_statics"
       ],
       "countries": [
         "GB"
@@ -4632,11 +4690,13 @@
     {
       "ip": "91.92.47.19",
       "first_seen": "2026-11-19 08:11:41",
-      "last_seen": "2026-11-19 08:11:42",
-      "report_count": 2,
+      "last_seen": "2026-12-01 22:59:39",
+      "report_count": 6,
       "scenarios": [
         "http-probing",
-        "http-sensitive-files"
+        "http-admin-interface-probing",
+        "http-sensitive-files",
+        "http-crawl-non_statics"
       ],
       "countries": [
         "GB"
@@ -4645,11 +4705,12 @@
     {
       "ip": "91.92.47.20",
       "first_seen": "2026-11-19 08:11:41",
-      "last_seen": "2026-11-19 08:11:43",
-      "report_count": 2,
+      "last_seen": "2026-12-01 22:59:39",
+      "report_count": 5,
       "scenarios": [
         "http-probing",
-        "http-sensitive-files"
+        "http-sensitive-files",
+        "http-crawl-non_statics"
       ],
       "countries": [
         "GB"
@@ -4658,11 +4719,12 @@
     {
       "ip": "91.92.47.21",
       "first_seen": "2026-11-19 08:11:41",
-      "last_seen": "2026-11-19 08:11:42",
-      "report_count": 2,
+      "last_seen": "2026-12-01 22:59:39",
+      "report_count": 5,
       "scenarios": [
         "http-probing",
-        "http-sensitive-files"
+        "http-sensitive-files",
+        "http-crawl-non_statics"
       ],
       "countries": [
         "GB"
