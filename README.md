@@ -3,8 +3,8 @@
 This repository provides a **daily-updated blocklist** of IP addresses involved in malicious HTTP attacks targeting servers. Designed to protect both your systems and mine, the blocklist defends against common HTTP-based threats, including **probing**, **exploit attempts**, and **malicious bots**.
 
 [![Threat Level](https://img.shields.io/badge/Threat%20Level-MEDIUM-yellow)](.)
-[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-365-blue)](.)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--02-brightgreen)](.)
+[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-362-blue)](.)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--03-brightgreen)](.)
 
 ## 🔍 About This List
 
@@ -19,9 +19,9 @@ This is my **private blocklist**, built from traffic that actually made it throu
 |           THREAT OVERVIEW            |
 +--------------------------------------+
 | Status: MEDIUM                       |
-| Active IPs: 365                      |
-| Total Reports: 23,251                |
-| Unique Sources: 6,052                |
+| Active IPs: 362                      |
+| Total Reports: 23,272                |
+| Unique Sources: 6,058                |
 +--------------------------------------+
 ```
 
@@ -33,13 +33,13 @@ This is my **private blocklist**, built from traffic that actually made it throu
 🔥 Most Common Attack Types
 ──────────────────────────
 
-                HTTP Probing ▏ 6996 ███████████████████████████████████ ( 30.3%)
-         HTTP Bad User Agent ▏ 3813 ███████████████████ ( 16.5%)
-HTTP Admin Interface Probing ▏ 2904 ██████████████ ( 12.6%)
-        HTTP Sensitive Files ▏ 2807 ██████████████ ( 12.2%)
+                HTTP Probing ▏ 7002 ███████████████████████████████████ ( 30.3%)
+         HTTP Bad User Agent ▏ 3816 ███████████████████ ( 16.5%)
+HTTP Admin Interface Probing ▏ 2909 ██████████████ ( 12.6%)
+        HTTP Sensitive Files ▏ 2811 ██████████████ ( 12.2%)
          HTTP Wordpress Scan ▏ 1568 ███████ (  6.8%)
-      HTTP Crawl Non Statics ▏ 1346 ██████ (  5.8%)
-            HTTP CVE Probing ▏  985 ████ (  4.3%)
+      HTTP Crawl Non Statics ▏ 1347 ██████ (  5.8%)
+            HTTP CVE Probing ▏  987 ████ (  4.3%)
        CVE-2017-9841 Exploit ▏  752 ███ (  3.3%)
      HTTP Backdoors Attempts ▏  692 ███ (  3.0%)
    CVE-2018-20062 (Thinkphp) ▏  383 █ (  1.7%)
@@ -56,14 +56,14 @@ HTTP Admin Interface Probing ▏ 2904 ██████████████
 🗺️ Top Source Countries
 ───────────────────────
 
- United States ▏ 7570 ███████████████████████████████████ ( 41.9%)
+ United States ▏ 7575 ███████████████████████████████████ ( 41.9%)
 United Kingdom ▏ 1982 █████████ ( 11.0%)
    Netherlands ▏ 1639 ███████ (  9.1%)
         France ▏ 1317 ██████ (  7.3%)
        Ireland ▏ 1284 █████ (  7.1%)
      Singapore ▏ 1071 ████ (  5.9%)
         Canada ▏  820 ███ (  4.5%)
-       Germany ▏  807 ███ (  4.5%)
+       Germany ▏  814 ███ (  4.5%)
       Bulgaria ▏  794 ███ (  4.4%)
          Japan ▏  790 ███ (  4.4%)
 ```
@@ -74,13 +74,14 @@ United Kingdom ▏ 1982 █████████ ( 11.0%)
 📅 Recent Activity (7 days)
 ──────────────────────────
 
-2026-11-25 ▏   33 ███████████████████████ ( 13.1%)
-2026-11-26 ▏   40 ████████████████████████████ ( 15.9%)
-2026-11-27 ▏   22 ███████████████ (  8.8%)
-2026-11-28 ▏   23 ████████████████ (  9.2%)
-2026-11-29 ▏   33 ███████████████████████ ( 13.1%)
-2026-11-30 ▏   50 ███████████████████████████████████ ( 19.9%)
-2026-12-01 ▏   50 ███████████████████████████████████ ( 19.9%)
+2026-11-26 ▏   40 ████████████████████████████ ( 16.7%)
+2026-11-27 ▏   22 ███████████████ (  9.2%)
+2026-11-28 ▏   23 ████████████████ (  9.6%)
+2026-11-29 ▏   33 ███████████████████████ ( 13.8%)
+2026-11-30 ▏   50 ███████████████████████████████████ ( 20.9%)
+2026-12-01 ▏   50 ███████████████████████████████████ ( 20.9%)
+2026-12-02 ▏   19 █████████████ (  7.9%)
+2026-12-03 ▏    2 █ (  0.8%)
 ```
 
 ## 🔒 Security Notes
