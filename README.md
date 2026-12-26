@@ -3,8 +3,8 @@
 This repository provides a **daily-updated blocklist** of IP addresses involved in malicious HTTP attacks targeting servers. Designed to protect both your systems and mine, the blocklist defends against common HTTP-based threats, including **probing**, **exploit attempts**, and **malicious bots**.
 
 [![Threat Level](https://img.shields.io/badge/Threat%20Level-MEDIUM-yellow)](.)
-[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-346-blue)](.)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--25-brightgreen)](.)
+[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-343-blue)](.)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--26-brightgreen)](.)
 
 ## 🔍 About This List
 
@@ -19,9 +19,9 @@ This is my **private blocklist**, built from traffic that actually made it throu
 |           THREAT OVERVIEW            |
 +--------------------------------------+
 | Status: MEDIUM                       |
-| Active IPs: 346                      |
-| Total Reports: 23,909                |
-| Unique Sources: 6,251                |
+| Active IPs: 343                      |
+| Total Reports: 23,940                |
+| Unique Sources: 6,258                |
 +--------------------------------------+
 ```
 
@@ -33,17 +33,17 @@ This is my **private blocklist**, built from traffic that actually made it throu
 🔥 Most Common Attack Types
 ──────────────────────────
 
-                HTTP Probing ▏ 7205 ███████████████████████████████████ ( 30.4%)
-         HTTP Bad User Agent ▏ 3901 ██████████████████ ( 16.5%)
-HTTP Admin Interface Probing ▏ 2997 ██████████████ ( 12.6%)
-        HTTP Sensitive Files ▏ 2915 ██████████████ ( 12.3%)
-         HTTP Wordpress Scan ▏ 1596 ███████ (  6.7%)
-      HTTP Crawl Non Statics ▏ 1393 ██████ (  5.9%)
-            HTTP CVE Probing ▏ 1020 ████ (  4.3%)
+                HTTP Probing ▏ 7213 ███████████████████████████████████ ( 30.4%)
+         HTTP Bad User Agent ▏ 3905 ██████████████████ ( 16.4%)
+HTTP Admin Interface Probing ▏ 2999 ██████████████ ( 12.6%)
+        HTTP Sensitive Files ▏ 2921 ██████████████ ( 12.3%)
+         HTTP Wordpress Scan ▏ 1599 ███████ (  6.7%)
+      HTTP Crawl Non Statics ▏ 1398 ██████ (  5.9%)
+            HTTP CVE Probing ▏ 1021 ████ (  4.3%)
        CVE-2017-9841 Exploit ▏  755 ███ (  3.2%)
-     HTTP Backdoors Attempts ▏  698 ███ (  2.9%)
+     HTTP Backdoors Attempts ▏  699 ███ (  2.9%)
    CVE-2018-20062 (Thinkphp) ▏  385 █ (  1.6%)
-      CVE-2022-41082 Exploit ▏  289 █ (  1.2%)
+      CVE-2022-41082 Exploit ▏  290 █ (  1.2%)
                  Netgear RCE ▏  192 █ (  0.8%)
  HTTP Path Traversal Probing ▏  180 █ (  0.8%)
        CVE-2021-26086 (Jira) ▏  112 █ (  0.5%)
@@ -56,15 +56,15 @@ HTTP Admin Interface Probing ▏ 2997 ██████████████
 🗺️ Top Source Countries
 ───────────────────────
 
- United States ▏ 7766 ███████████████████████████████████ ( 41.8%)
-United Kingdom ▏ 2066 █████████ ( 11.1%)
+ United States ▏ 7777 ███████████████████████████████████ ( 41.8%)
+United Kingdom ▏ 2079 █████████ ( 11.2%)
    Netherlands ▏ 1703 ███████ (  9.2%)
         France ▏ 1360 ██████ (  7.3%)
        Ireland ▏ 1284 █████ (  6.9%)
-     Singapore ▏ 1087 ████ (  5.9%)
-       Germany ▏  864 ███ (  4.7%)
+     Singapore ▏ 1087 ████ (  5.8%)
+       Germany ▏  864 ███ (  4.6%)
+      Bulgaria ▏  824 ███ (  4.4%)
         Canada ▏  820 ███ (  4.4%)
-      Bulgaria ▏  818 ███ (  4.4%)
          Japan ▏  792 ███ (  4.3%)
 ```
 
@@ -74,14 +74,13 @@ United Kingdom ▏ 2066 █████████ ( 11.1%)
 📅 Recent Activity (7 days)
 ──────────────────────────
 
-2026-12-18 ▏   32 ███████████████████████ ( 14.2%)
-2026-12-19 ▏   47 ███████████████████████████████████ ( 20.9%)
-2026-12-20 ▏   35 ██████████████████████████ ( 15.6%)
-2026-12-21 ▏   25 ██████████████████ ( 11.1%)
-2026-12-22 ▏   29 █████████████████████ ( 12.9%)
-2026-12-23 ▏   27 ████████████████████ ( 12.0%)
-2026-12-24 ▏   27 ████████████████████ ( 12.0%)
-2026-12-25 ▏    3 ██ (  1.3%)
+2026-12-19 ▏   42 ███████████████████████████████████ ( 19.2%)
+2026-12-20 ▏   35 █████████████████████████████ ( 16.0%)
+2026-12-21 ▏   25 ████████████████████ ( 11.4%)
+2026-12-22 ▏   29 ████████████████████████ ( 13.2%)
+2026-12-23 ▏   27 ██████████████████████ ( 12.3%)
+2026-12-24 ▏   27 ██████████████████████ ( 12.3%)
+2026-12-25 ▏   34 ████████████████████████████ ( 15.5%)
 ```
 
 ## 🔒 Security Notes
