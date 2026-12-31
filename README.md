@@ -3,8 +3,8 @@
 This repository provides a **daily-updated blocklist** of IP addresses involved in malicious HTTP attacks targeting servers. Designed to protect both your systems and mine, the blocklist defends against common HTTP-based threats, including **probing**, **exploit attempts**, and **malicious bots**.
 
 [![Threat Level](https://img.shields.io/badge/Threat%20Level-MEDIUM-yellow)](.)
-[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-339-blue)](.)
-[![Last Updated](https://img.shields.io/badge/Updated-2026--12--30-brightgreen)](.)
+[![IPs Blocked](https://img.shields.io/badge/IPs%20Blocked-331-blue)](.)
+[![Last Updated](https://img.shields.io/badge/Updated-2026--12--31-brightgreen)](.)
 
 ## 🔍 About This List
 
@@ -19,9 +19,9 @@ This is my **private blocklist**, built from traffic that actually made it throu
 |           THREAT OVERVIEW            |
 +--------------------------------------+
 | Status: MEDIUM                       |
-| Active IPs: 339                      |
-| Total Reports: 24,037                |
-| Unique Sources: 6,281                |
+| Active IPs: 331                      |
+| Total Reports: 24,058                |
+| Unique Sources: 6,288                |
 +--------------------------------------+
 ```
 
@@ -33,19 +33,19 @@ This is my **private blocklist**, built from traffic that actually made it throu
 🔥 Most Common Attack Types
 ──────────────────────────
 
-                HTTP Probing ▏ 7243 ███████████████████████████████████ ( 30.4%)
-         HTTP Bad User Agent ▏ 3918 ██████████████████ ( 16.4%)
-HTTP Admin Interface Probing ▏ 3016 ██████████████ ( 12.7%)
+                HTTP Probing ▏ 7248 ███████████████████████████████████ ( 30.4%)
+         HTTP Bad User Agent ▏ 3924 ██████████████████ ( 16.4%)
+HTTP Admin Interface Probing ▏ 3018 ██████████████ ( 12.6%)
         HTTP Sensitive Files ▏ 2933 ██████████████ ( 12.3%)
          HTTP Wordpress Scan ▏ 1606 ███████ (  6.7%)
       HTTP Crawl Non Statics ▏ 1401 ██████ (  5.9%)
-            HTTP CVE Probing ▏ 1028 ████ (  4.3%)
+            HTTP CVE Probing ▏ 1030 ████ (  4.3%)
        CVE-2017-9841 Exploit ▏  756 ███ (  3.2%)
      HTTP Backdoors Attempts ▏  701 ███ (  2.9%)
    CVE-2018-20062 (Thinkphp) ▏  385 █ (  1.6%)
-      CVE-2022-41082 Exploit ▏  292 █ (  1.2%)
-                 Netgear RCE ▏  193 █ (  0.8%)
- HTTP Path Traversal Probing ▏  180 █ (  0.8%)
+      CVE-2022-41082 Exploit ▏  293 █ (  1.2%)
+                 Netgear RCE ▏  194 █ (  0.8%)
+ HTTP Path Traversal Probing ▏  184 █ (  0.8%)
        CVE-2021-26086 (Jira) ▏  112 █ (  0.5%)
       CVE-2019-18935 Exploit ▏   76 █ (  0.3%)
 ```
@@ -56,10 +56,10 @@ HTTP Admin Interface Probing ▏ 3016 ██████████████
 🗺️ Top Source Countries
 ───────────────────────
 
- United States ▏ 7816 ███████████████████████████████████ ( 41.9%)
+ United States ▏ 7825 ███████████████████████████████████ ( 41.9%)
 United Kingdom ▏ 2084 █████████ ( 11.2%)
-   Netherlands ▏ 1717 ███████ (  9.2%)
-        France ▏ 1362 ██████ (  7.3%)
+   Netherlands ▏ 1718 ███████ (  9.2%)
+        France ▏ 1364 ██████ (  7.3%)
        Ireland ▏ 1284 █████ (  6.9%)
      Singapore ▏ 1087 ████ (  5.8%)
        Germany ▏  873 ███ (  4.7%)
@@ -74,13 +74,14 @@ United Kingdom ▏ 2084 █████████ ( 11.2%)
 📅 Recent Activity (7 days)
 ──────────────────────────
 
-2026-12-23 ▏   27 ███████████████████████ ( 14.6%)
-2026-12-24 ▏   27 ███████████████████████ ( 14.6%)
-2026-12-25 ▏   34 █████████████████████████████ ( 18.4%)
-2026-12-26 ▏   28 ████████████████████████ ( 15.1%)
-2026-12-27 ▏   40 ███████████████████████████████████ ( 21.6%)
-2026-12-28 ▏   12 ██████████ (  6.5%)
-2026-12-29 ▏   17 ██████████████ (  9.2%)
+2026-12-24 ▏   26 ██████████████████████ ( 14.6%)
+2026-12-25 ▏   34 █████████████████████████████ ( 19.1%)
+2026-12-26 ▏   28 ████████████████████████ ( 15.7%)
+2026-12-27 ▏   40 ███████████████████████████████████ ( 22.5%)
+2026-12-28 ▏   12 ██████████ (  6.7%)
+2026-12-29 ▏   17 ██████████████ (  9.6%)
+2026-12-30 ▏   19 ████████████████ ( 10.7%)
+2026-12-31 ▏    2 █ (  1.1%)
 ```
 
 ## 🔒 Security Notes
